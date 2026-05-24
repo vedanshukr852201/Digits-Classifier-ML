@@ -47,3 +47,9 @@ To install the dependencies:
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn
+```
+## Author
+
+Vedanshu Kumar
+
+GitHub: https://github.com/vedanshukr852201
